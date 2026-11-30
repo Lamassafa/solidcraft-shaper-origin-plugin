@@ -1,6 +1,6 @@
 # solidcraft-shaper-origin-plugin
 A plugin to export SVG files from solidcraft and use them on a a Shaper Origin handheld CNC router
-To install it, first download the .ZIP file (don't extract it) go to Solidcraft > settings > Plugins > Install plugin, select the .2IP file and that's it.
+To install it, first download the .ZIP file (don't extract it) go to Solidcraft > settings > Plugins > Install plugin, select the .ZIP file and that's it.
 
 Note: This is a V0.1 version, I was very basically tested: 
 - Runs on Solidcraft (0.51.2),

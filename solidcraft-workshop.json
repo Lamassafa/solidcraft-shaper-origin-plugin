@@ -7,7 +7,7 @@
   "licence": "MIT",
   "min_app_version": "0.50.0",
   "summary": "Exports color coded SVG files that can be directly used on the Shaper Origin handheld CNC router and that contain geometry and depth of cut information.",
-  "category": "exporters",
+  "category": "tools",
   "tags": ["shaper", "origin", "svg"],
   "permissions": ["commands:sketch"],
   "files": [

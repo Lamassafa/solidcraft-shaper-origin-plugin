@@ -12,6 +12,6 @@
   "permissions": ["commands:sketch"],
   "files": [
     { "asset": "shaper-origin-svg.zip", "role": "package" },
-    { "path": "docs/plugin_logo.pngg", "role": "image" }
+    { "path": "docs/plugin_logo.png", "role": "image" }
   ]
 }

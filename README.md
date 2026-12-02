@@ -3,7 +3,7 @@
 # Shaper Origin SVG for SolidCraft
 
 A [SolidCraft](https://github.com/tangency-labs/solidcraft) plugin that exports flat parts as SVG cut
-files for the Shaper Origin handheld CNC router, like the Shaper Utilities add-in for Autodesk Fusion. Small disclaimer : This is my very first plugin (or even piece of code actually), so please be indulgent if you find issues. I'll be testing this "on the go", as I use the plugin with my own shaper Origin and will probably find more corner cases. If you find such cases, don't hesitate to drop a message here or on Solidcraft's discord (there's a thread about this plugin)
+files for the Shaper Origin handheld CNC router, like the Shaper Utilities add-in for Autodesk Fusion. Small disclaimer : This is my very first plugin (or even piece of code actually), so please be indulgent if you find issues. I'll be testing this "on the go", as I use the plugin with my own shaper Origin and will probably find more corner cases. If you find such cases, don't hesitate to drop a message on Github or on Solidcraft's discord (there's a thread about this plugin)
 
 Not affiliated with or endorsed by Shaper Tools. Shaper and Origin are their trademarks.
 

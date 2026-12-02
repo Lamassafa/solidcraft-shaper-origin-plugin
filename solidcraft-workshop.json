@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "id": "solidcraft-shaper-origin",
-  "name": "Shaper Origin SVG Exporter for Solidcraft",
+  "id": "shaper-origin-svg",
+  "name": "Shaper Origin SVG",
   "kind": "plugin",
-  "version": "v1.0.0",
+  "version": "0.2.0",
   "licence": "MIT",
-  "min_app_version": "0.50.0",
-  "summary": "Exports color coded SVG files that can be directly used on the Shaper Origin handheld CNC router and that contain geometry and depth of cut information.",
+  "min_app_version": "0.52.0",
+  "summary": "Exports flat parts as colour-coded SVG cut files for the Shaper Origin handheld CNC router: outline, through holes and pockets, with their cut depths encoded.",
   "category": "tools",
-  "tags": ["shaper", "origin", "svg"],
-  "permissions": ["commands:sketch"],
+  "tags": ["shaper", "origin", "svg", "cnc", "export"],
+  "permissions": [],
   "files": [
     { "asset": "shaper-origin-svg.zip", "role": "package" },
-    { "path": "docs/plugin_logo.png", "role": "image" }
+    { "path": "docs/logo.svg", "role": "image" }
   ]
 }

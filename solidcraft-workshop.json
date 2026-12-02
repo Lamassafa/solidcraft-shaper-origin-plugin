@@ -3,7 +3,7 @@
   "id": "shaper-origin-svg",
   "name": "Shaper Origin SVG",
   "kind": "plugin",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "licence": "MIT",
   "min_app_version": "0.52.0",
   "summary": "Exports flat parts as colour-coded SVG cut files for the Shaper Origin handheld CNC router: outline, through holes and pockets, with their cut depths encoded.",

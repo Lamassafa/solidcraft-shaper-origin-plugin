@@ -81,6 +81,7 @@ Pushing a tag such as `v0.3.0` works too.
 
 ## Changes
 
+- 0.2.1: PNG logo for the Workshop listing; no change to the plugin itself.
 - 0.2.0: pockets run through deeper cuts (crossing slots); faces meeting at an edge are matched
   exactly; plugin icon; template layout with CI releases.
 - 0.1.0: first release.

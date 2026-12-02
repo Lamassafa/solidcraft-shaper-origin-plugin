@@ -1,7 +1,7 @@
 {
   "id": "shaper-origin-svg",
   "name": "Shaper Origin SVG",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Exports flat parts as SVG cut files for the Shaper Origin: outline, through holes and pockets, colour-coded, with their cut depths encoded.",
   "min_host_version": "0.52.0",
   "updates": {

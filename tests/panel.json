@@ -1,0 +1,5 @@
+{
+  "entry": "svg",
+  "design": "panel-design.json",
+  "params": {"units": "mm"}
+}

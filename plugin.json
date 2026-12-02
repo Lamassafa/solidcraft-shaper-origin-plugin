@@ -1,0 +1,141 @@
+{
+  "id": "shaper-origin-svg",
+  "name": "Shaper Origin SVG",
+  "version": "0.2.0",
+  "description": "Exports flat parts as SVG cut files for the Shaper Origin: outline, through holes and pockets, colour-coded, with their cut depths encoded.",
+  "min_host_version": "0.52.0",
+  "updates": {
+    "github": "Lamassafa/solidcraft-shaper-origin-plugin"
+  },
+  "capabilities": [
+    "formats@0.2"
+  ],
+  "runtime": {
+    "module": "plugin.wasm",
+    "commands": [
+      "document.inspect",
+      "model.mesh",
+      "model.faces"
+    ],
+    "entries": [
+      {
+        "name": "svg",
+        "kind": "exporter",
+        "extensions": [
+          "svg"
+        ],
+        "label": "Shaper Origin SVG",
+        "input_schema": {
+          "type": "object",
+          "x-solidcraft-icon": "assets/shaper-origin-svg.svg",
+          "properties": {
+            "face": {
+              "type": "array",
+              "title": "Top face",
+              "description": "Optional: the flat face the router cuts into. Leave empty to find it automatically.",
+              "maxItems": 1,
+              "x-solidcraft-selection": {
+                "version": 1,
+                "accept": [
+                  "face"
+                ]
+              }
+            },
+            "side": {
+              "type": "string",
+              "title": "Cut from",
+              "description": "Which side the router works from when no face is picked. Automatic picks the side with the pockets.",
+              "default": "auto",
+              "oneOf": [
+                {
+                  "const": "auto",
+                  "title": "Automatic"
+                },
+                {
+                  "const": "+Z",
+                  "title": "Top (+Z)"
+                },
+                {
+                  "const": "-Z",
+                  "title": "Bottom (-Z)"
+                },
+                {
+                  "const": "+Y",
+                  "title": "Back (+Y)"
+                },
+                {
+                  "const": "-Y",
+                  "title": "Front (-Y)"
+                },
+                {
+                  "const": "+X",
+                  "title": "Right (+X)"
+                },
+                {
+                  "const": "-X",
+                  "title": "Left (-X)"
+                }
+              ]
+            },
+            "bodies": {
+              "type": "array",
+              "title": "Bodies",
+              "description": "Optional: the bodies to export, laid out side by side. Leave empty for every visible body.",
+              "items": {
+                "type": "string"
+              }
+            },
+            "pockets": {
+              "type": "boolean",
+              "title": "Include pockets",
+              "description": "Export pocket floors as grey pocket cuts with their depths.",
+              "default": true
+            },
+            "extend_pockets": {
+              "type": "boolean",
+              "title": "Run pockets through deeper cuts",
+              "description": "Cut each pocket's whole opening at its depth, over the deeper pockets and holes it meets, so a round bit leaves no material where pockets cross.",
+              "default": true
+            },
+            "units": {
+              "type": "string",
+              "title": "File units",
+              "default": "mm",
+              "oneOf": [
+                {
+                  "const": "mm",
+                  "title": "Millimetres"
+                },
+                {
+                  "const": "in",
+                  "title": "Inches"
+                }
+              ]
+            },
+            "tolerance": {
+              "type": "number",
+              "title": "Curve tolerance",
+              "description": "How closely arcs and curves are followed by straight segments.",
+              "default": 0.05,
+              "minimum": 0.001,
+              "maximum": 5,
+              "unit": "mm"
+            },
+            "spacing": {
+              "type": "number",
+              "title": "Gap between parts",
+              "default": 10,
+              "minimum": 0,
+              "unit": "mm"
+            }
+          }
+        }
+      }
+    ],
+    "limits": {
+      "fuel": 10000000000,
+      "memory_mib": 64,
+      "deadline_ms": 30000
+    }
+  }
+}

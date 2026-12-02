@@ -3,7 +3,7 @@
 # Shaper Origin SVG for SolidCraft
 
 A [SolidCraft](https://github.com/tangency-labs/solidcraft) plugin that exports flat parts as SVG cut
-files for the Shaper Origin handheld CNC router, like the Shaper Utilities add-in for Autodesk Fusion.
+files for the Shaper Origin handheld CNC router, like the Shaper Utilities add-in for Autodesk Fusion. Small disclaimer : This is my very first plugin (or even piece of code actually), so please be indulgent if you find issues. I'll be testing this "on the go", as I use the plugin with my own shaper Origin and will probably find more corner cases. If you find such cases, don't hesitate to drop a message here or on Solidcraft's discord (there's a thread about this plugin)
 
 Not affiliated with or endorsed by Shaper Tools. Shaper and Origin are their trademarks.
 
@@ -39,9 +39,9 @@ Several bodies are laid out side by side in one file.
 
 ### Crossing pockets
 
-When a shallow pocket crosses a deeper one (two slots of 5 and 10 mm, say), the shallow one is cut
-over its whole opening, running over the deeper cut, and the deeper one is then cut on down. Cut as
-separate pieces, a round bit would leave material in the corners where the pockets meet.
+It solves an irritating issue I had with Fusion's plugin : when a shallower pocket crosses a deeper one (two slots of 5 and 10 mm, say), They were cut as
+separate pieces, a round bit would therefore leave material in the corners where the pockets meet. In this version, the shallow one is cut
+over its whole opening, running over the deeper cut, and the deeper one is then cut on down. 
 [docs/example-cross-pockets.svg](docs/example-cross-pockets.svg) is such an export.
 
 ## Limits

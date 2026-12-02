@@ -7,6 +7,19 @@ files for the Shaper Origin handheld CNC router, like the Shaper Utilities add-i
 
 Not affiliated with or endorsed by Shaper Tools. Shaper and Origin are their trademarks.
 
+## What it does differently
+
+### Crossing pockets
+
+It solves an irritating issue I had with Fusion's plugin : when a shallower cut  crosses a deeper one (two crossing slots of 5 and 10 mm, say), They were cut as
+separate pieces. A round bit would therefore leave material in the corners where the pockets meet. In this version, the shallow one is cut
+over its whole opening, running over the deeper cut, and the deeper one is then cut on down. 
+[docs/example-cross-pockets.svg](docs/example-cross-pockets.svg) is such an export.
+
+### Multiple bodies
+If your design contains multiple bodies laid at the right distance, you should be able to export them as 1 SVG and only have to place that design on your workpiece instead of having to import and place each and every one of them. I think it can be useful for small and/or repetitive pieces. I did not test this myself in the workshop yet though ;)
+
+
 ## Install
 
 1. Download `shaper-origin-svg.zip` from the [latest release](https://github.com/Lamassafa/solidcraft-shaper-origin-plugin/releases/latest) (don't unzip it).
@@ -36,13 +49,6 @@ Several bodies are laid out side by side in one file.
 - **Bodies**: which bodies to export (default: every visible body).
 - **Include pockets**, **Run pockets through deeper cuts** (see below), **File units** (mm or in),
   **Curve tolerance** (default 0.05 mm), **Gap between parts** (default 10 mm).
-
-### Crossing pockets
-
-It solves an irritating issue I had with Fusion's plugin : when a shallower pocket crosses a deeper one (two slots of 5 and 10 mm, say), They were cut as
-separate pieces, a round bit would therefore leave material in the corners where the pockets meet. In this version, the shallow one is cut
-over its whole opening, running over the deeper cut, and the deeper one is then cut on down. 
-[docs/example-cross-pockets.svg](docs/example-cross-pockets.svg) is such an export.
 
 ## Limits
 

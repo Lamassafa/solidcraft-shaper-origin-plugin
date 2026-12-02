@@ -1,4 +1,4 @@
-<img src="docs/logo.svg" width="96" alt="">
+<img src="docs/logo.png" width="96" alt="">
 
 # Shaper Origin SVG for SolidCraft
 

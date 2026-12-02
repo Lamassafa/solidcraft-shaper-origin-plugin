@@ -12,6 +12,6 @@
   "permissions": [],
   "files": [
     { "asset": "shaper-origin-svg.zip", "role": "package" },
-    { "path": "docs/logo.svg", "role": "image" }
+    { "path": "docs/logo.png", "role": "image" }
   ]
 }
